@@ -3,3 +3,4 @@ packages:
   - 'electric/packages/typescript-client'
   - 'electric/packages/experimental'
   - 'electric/packages/react-hooks'
+trustLockfile: true
